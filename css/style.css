@@ -51,14 +51,9 @@ html, body {
 
 /* Outer Monitor / BIOS Chassis */
 .bios-wrapper {
-  width: 96vw;
-  max-width: 1040px;
-  height: 92vh;
-  max-height: 780px;
+  width: 100vw;
+  height: 100vh;
   background-color: var(--bios-dark-blue);
-  border: 4px solid #333333;
-  border-radius: 6px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.8);
   display: flex;
   flex-direction: column;
   padding: 6px;
@@ -581,8 +576,8 @@ html, body {
   }
 
   .bios-wrapper {
-    width: 98vw;
-    height: 98vh;
+    width: 100vw;
+    height: 100vh;
     padding: 2px;
   }
 
